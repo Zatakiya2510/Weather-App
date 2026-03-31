@@ -1,0 +1,10 @@
+.app-layout {
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 58% 42%;
+  gap: 20px;
+  padding: 20px;
+  background: #030b1c;
+  overflow: hidden;
+}
